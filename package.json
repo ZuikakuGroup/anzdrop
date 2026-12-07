@@ -43,7 +43,7 @@
     "@hibiki-js/stripe": "^0.3.0",
     "@simplewebauthn/browser": "^14.0.0",
     "@simplewebauthn/server": "^14.1.0",
-    "@stripe/react-stripe-js": "^7.1.0",
+    "@stripe/react-stripe-js": "^8.0.0",
     "@stripe/stripe-js": "^10.4.0",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.13",
