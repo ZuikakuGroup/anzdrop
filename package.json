@@ -46,7 +46,7 @@
     "@stripe/react-stripe-js": "^8.0.0",
     "@stripe/stripe-js": "^10.5.0",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "aws4fetch": "^1.0.20",
     "chart.js": "^4.6.2",
     "fflate": "^0.8.3",
