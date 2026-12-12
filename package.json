@@ -48,7 +48,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.14",
     "aws4fetch": "^1.0.20",
-    "chart.js": "^4.6.2",
+    "chart.js": "^4.6.3",
     "fflate": "^0.8.4",
     "hono": "^4.13.23",
     "jose": "^6.3.0",
