@@ -76,7 +76,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "hash-wasm": "^4.13.0",
     "jsdom": "^31.3.0",
-    "miniflare": "^4.20260730.0",
+    "miniflare": "^5.20261216.0",
     "tailwindcss": "^4",
     "typescript": "^5",
     "typescript-eslint": "^8.75.0",
